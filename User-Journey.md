@@ -36,18 +36,26 @@ _The video is over and the man unconsciously scrolls down, after a few mildly in
 _The next morning when the old man opens his phone it facebooks pops up with the video of the labrador. The man looks closer, apparently, it is part of a campaign on adopting shelter pets. Apparently, it offers a way to learn about shelter pets in your area. The man is curious and decides to click on it and is redirected to our website._ 
 
 **3. Arriving at our landing page**
-* Filling in postal code to determine location: This
-* Set prefered range
-* Pick an animal type
-* Press enter
+The landing page is where visitors will get their first impression of our website. This means it must be clean, clear and professional in order to smoothen the road towards the experience. It will need pictures of our cute animated animals and artstyle to set the mood. People must feel safe on our site which means that it must look professional, otherwise, people will be hessistant to enter their location details. 
+
+* Filling in postal code to determine location: The user can enter their postal code so that we can determine their location and show the animals currently residing in shelters near the user. We take this information from the original #AdoptPureLove pet search section. This will be done with a field that allows the user to enter their postal code themselves. In the future, we think of adding an option where the user can select their location on a map. 
+* Set prefered range: The user can search for animals in a range that is comfortable for them, some users will find it no problem to spend a day driving to pick up their new pet, others might be less mobile and would prefer to only search for animals in their neighbourhood. It would be a waste of data to load all the animals in a 200-kilometre range.
+* Pick an animal type: For now this option will consist of cat/dog/cat&dog, people looking for a pet, in general, will see all available kinds of pets while people interested only in cats or dogs can search in a more efficient way. 
+* Press enter: Only once the visitor has filled in the three beforementioned fields, will they be able to start the experience. Our experience needs these requirements to be fulfilled in order to run properly and efficiently. Only when all the fields are filled in correctly will the user be able to click on the start button. It will brighten up when the requirements are met. 
+
+_The old man is looking at the landing page. It has a clean look to it, there is a big box in the middle that asks for his postal code in order to search his surroundings for shelter animals. This seems to be making sense and after entering his location another box pops up. It asks him for the size of the area his wishes to search for a new pet. He enters 50 miles. The man frowns and scales down the range to 20 miles. He is not as mobile as het was but 20 miles he can do on his own without having to ask his son-in-law to drive him. Then the final box pops up, Are you looking for cats, dogs or both? The man selects dogs, cats can be fine company, however, dogs have always held a special place in his heart. Then a box with Start lights up on the bottom of the screen and the man feels a tingle of excitement pass through his body as he presses it. 
 
 **4. Looking at the loading screen with serious information**
+The loading screen is an important part of our experience, we lure people in with the excitement of looking for a pet and the cuteness of animals. However, it is important that we appeal to their sense of sympathy towards animals in order to persuade them to adopt a shelter pet. This we do by filling the loading screen with neatly designed statistics on the current situation of animals shelters. By showing people that shelter animals are full of love as well we hope that people will consider offering a shelter dog a new home instead of buying a dog somewhere else. The loading screen is where we create the awareness that we need in order to later persuade animal lovers to make a responsible choice. This is why the loading screen will stay for quite some seconds and can only be clicked away when it is "done loading" almost forcing people to study the information on the screen. we can also use animations to attract attention to our statistics.
+
+_A loading screen pops up, whilst smooth animations form charts on the screen. The old man inspects them. X million cats and dogs that live in shelters in America alone! That surprises the old man, he knew about animal shelters but not that there are so many animals without a proper home. He supposes he never paid it any thought before, still, these numbers are higher than he would have thought. The old man starts thinking about the information while the program is loading. Perhaps I can do something to help out, I could adopt an older dog, I can offer it a new home for its final years whilst it could keep me company for a while. It would be good to have a companion around the house again, and taking care of a dog again would give his days a new purpose. This sounded like a fair deal in the old man's head, almost like the right thing to do._
 
 **5. Starting the interactive experience**
 * Observes surroundings
 * Approaches cute pet model 
 * Interacts with the animal. 
 * Receives information about the pet
+A female German shepherd sits on a porch, Her fur shows a few patches of greyish hair, yet she stares at him with bright intelligent eyes that have a mischievous twinkle to it. 
 * Switch to the next pet. 
 
 **6. Repeat step 5 with different animal**
