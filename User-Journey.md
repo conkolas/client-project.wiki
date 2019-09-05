@@ -35,24 +35,24 @@ _The video is over and the man unconsciously scrolls down, after a few mildly in
 
 _The next morning when the old man opens his phone it facebooks pops up with the video of the labrador. The man looks closer, apparently, it is part of a campaign on adopting shelter pets. Apparently, it offers a way to learn about shelter pets in your area. The man is curious and decides to click on it and is redirected to our website._ 
 
-**Landing page**
+**3. Arriving at our landing page**
 * Filling in postal code to determine location: This
 * Set prefered range
 * Pick an animal type
 * Press enter
 
-**Looks at the loading screen with serious information**
+**4. Looking at the loading screen with serious information**
 
-**Starts experience**
+**5. Starting the interactive experience**
 * Observes surroundings
 * Approaches cute pet model 
 * Interacts with the animal. 
 * Receives information about the pet
 * Switch to the next pet. 
 
-**repeat step 5 with different animal**
+**6. Repeat step 5 with different animal**
 
-**player is done**
+**7.player is done**
 * Switch to the final page with extra info
 * player is encouraged to visit https://theshelterpetproject.org/pet-search/ 
 * experience ended
