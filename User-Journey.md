@@ -21,10 +21,10 @@ We also provide the experience of visiting an animal shelter but online, instead
 **User journey:** *enter project name here* 
 Different parts of the experience are split up in blocks that belong together and can combine for a shorter overall visualisation of the process. I just wanted to work out the details.  
 
-**A person considers acquiring a pet. **
+**A person considers acquiring a pet.**
 
 
-**Finds our interactive experience. **
+**Finds our interactive experience.**
 
 **Landing page**
 * Filling in postal code to determine location
@@ -34,7 +34,7 @@ Different parts of the experience are split up in blocks that belong together an
 
 **Looks at the loading screen with serious information**
 
-**Starts experience **
+**Starts experience**
 * Observes surroundings
 * Approaches cute pet model 
 * Interacts with the animal. 
