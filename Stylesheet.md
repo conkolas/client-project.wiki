@@ -1,1 +1,1 @@
-![](https://files.slack.com/files-pri/TMLCBQLLB-FN1V7FSMN/stylesheet.jpg)
+![](https://user-images.githubusercontent.com/5579599/64355178-0a6d7100-d001-11e9-8f95-353526aa0450.jpg)
