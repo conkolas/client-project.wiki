@@ -1,9 +1,9 @@
 **Target audience:** American people that love cats and dogs. They are considering adding a pet to their family. Some have own pets already or have before, others are looking to for their first. Regardless of that, these people all share an affinity for animals. Half of the pet-owning Americans already shows interest in adopting pets from animal shelters. However, some misperceptions about pet shelters still remain. The other half has never considered the option when looking for a dog or don’t know about the importance of pet adoption. 
 
-- Age:  24-44 and 45+
-- Nationality: American.
-- Social class: Any, owning pets is something that is spread throughout most social classes. 
-- Type: Fence sitters → people that want to acquire a pet but are still doubting where to find them or that are simply uninformed at the moment.
+* Age:  24-44 and 45+
+* Nationality: American.
+* Social class: Any, owning pets is something that is spread throughout most social classes. 
+* Type: Fence sitters → people that want to acquire a pet but are still doubting where to find them or that are simply uninformed at the moment.
 
 
 **Goal:** Creating awareness among people that are looking for a pet about the fact that millions of cats and dogs currently live in shelters looking for a home. We will inform people with good looking statistics and information on animal shelters that will convey the seriousness of the situation. 
@@ -32,18 +32,18 @@ Different parts of the experience are split up in blocks that belong together an
 * Pick animal type
 * Press enter
 
-**Looks at loading screen with serious information**
+**Looks at the loading screen with serious information**
 
 **Starts experience **
-*Observes surroundings
-*Approaches cute pet model 
-*Interacts with animal. 
-*Receives information about the pet
-*Switch to the next pet. 
+* Observes surroundings
+* Approaches cute pet model 
+* Interacts with the animal. 
+* Receives information about the pet
+* Switch to the next pet. 
 
 **repeat step 5 with different animal**
 
 **player is done**
-* Switch to final page with extra info
+* Switch to the final page with extra info
 * player is encouraged to visit https://theshelterpetproject.org/pet-search/ 
 * experience ended
