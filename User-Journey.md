@@ -51,6 +51,7 @@ The loading screen is an important part of our experience, we lure people in wit
 _A loading screen pops up, whilst smooth animations form charts on the screen. The old man inspects them. X million cats and dogs that live in shelters in America alone! That surprises the old man, he knew about animal shelters but not that there are so many animals without a proper home. He supposes he never paid it any thought before, still, these numbers are higher than he would have thought. The old man starts thinking about the information while the program is loading. Perhaps I can do something to help out, I could adopt an older dog, I can offer it a new home for its final years whilst it could keep me company for a while. It would be good to have a companion around the house again, and taking care of a dog again would give his days a new purpose. This sounded like a fair deal in the old man's head, almost like the right thing to do._
 
 **5. Starting the interactive experience**
+This is the truly interactive part. The player is dropped into the animal pen with 10 animals models. 
 * Observes surroundings
 * Approaches cute pet model 
 * Interacts with the animal. 
