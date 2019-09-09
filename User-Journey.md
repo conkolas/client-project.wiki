@@ -53,16 +53,20 @@ _A loading screen pops up, whilst smooth animations form charts on the screen. T
 **5. Starting the interactive experience**
 This is a truly interactive part. The player is dropped into the animal pen with 10 animals models. They will need some time to take in their surroundings. Afterwards, they can approach and interact with the animals in order to find out about their details. Which can be a picture, age, breed, etc. The player can interact and play with all the animals before they are nudged onto the next step. 
 
-* Observes surroundings: When the player is dropped into the animal pen with the pets they will first need a few seconds to take in their surroundings to establish where they are. They will be greeted with a sunny day on what appears to be an animal daycare/shelter located in a spacious rural area. Whilst the sound of happy barks and growls fills the air, the player decides to look around the animal pen they will notice about 10 pets patiently waiting for the player to approach them. Everything about the environment
-* Approaches cute pet model 
-* Interacts with the animal. 
-* Receives information about the pet
-A female German shepherd sits on a porch, Her fur shows a few patches of greyish hair, yet she stares at him with bright intelligent eyes that have a mischievous twinkle to it. 
-* Switch to the next pet. 
+* Observes surroundings: When the player is dropped into the animal pen with the pets they will first need a few seconds to take in their surroundings to establish where they are. They will be greeted with a sunny day on what appears to be an animal daycare/shelter located in a spacious rural area. Whilst the sound of happy barks and growls fills the air, the player decides to look around the animal pen they will notice about 10 pets patiently waiting for the player to approach them. Everything about the environment should feel inviting and positive. 
+* Approaches cute pet model: The player can approach a pet of their choice, when it gets close enough there will be a button prompt to confirm the interaction.
+* Interacts with the animal: The player can now pet, feed or play with the animal that was picked out. The player also has access to extra information about the pet now that they are locked in interaction. The goal of the game is that the player finds the correct animal based on the features described by a letter that the Animal shelter has received.  
+* Switch to the next pet: the player can interact with different pets. 
+
+_The game is done loading and the old man finds himself in some kind of animal pen filled with animated dogs. The man chuckles as he observes the low poly models walking around him. They look friendly and bark happily at the man. He walks over to a smaller model, a picture pops up. Apparently this is a young energetic Corgi called Duke Floofington. The man chuckles but decides to move on, a friendly little guy but not what he is looking for. The man interacts with a few more dogs around the pen._
 
 **6. Repeat step 5 with different animal**
 
+_After interaction with a few dogs, the old man notices a big brown dog sitting in the corner, exactly what I'm looking for the man thinks, he has always had an affinity for bigger dogs over the small ones. The man walks over towards the big brown dog using the arrows on his keyboard, as he gets close a name picture pops up over the dogs head. Her name is Jenny, the man mumbles as he clicks on the picture, it enlarges and fills the screen. A female German shepherd sits on a porch, her fur shows a few patches of greyish hair, yet she stares at him with bright intelligent eyes that have a mischievous twinkle to it. A wide grin spreads over the man's face, the same look that Hunter used to give him._
+
 **7.player is done**
-* Switch to the final page with extra info
-* player is encouraged to visit https://theshelterpetproject.org/pet-search/ 
-* experience ended
+* Switch to the final page with extra info: Just some extra info on the requirements and responsibilities of adopting a pet. 
+* player is encouraged to visit https://theshelterpetproject.org/pet-search/: The official website of the Shelter pet project that we encourage our players to visit after we have warmed them up to our cause. 
+* experience ended: The player has left our experience and is now adopting a pet as we speak! Really it's quite amazing. 
+
+_After the old man enjoys the interaction with Jenny for a bit he comes to a decision, why not visit her shelter and see what she is really like? Taking a look won't hurt and perhaps I can offer her a new home. The man clicks on the visit website button. Before he is transferred there another page pops up with some extra info on adopting animals. Then he is redirected to the official website of the Shelter pet project._
