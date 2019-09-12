@@ -6,14 +6,12 @@ Shot 3: However, when people are unable to properly care for their pets or lose 
 
 Shot 4: ... are abandoned or brought to animal shelters.
 
-Shot 5: In the US, 6,5 million animals enter shelters every year.  Out of which 3.3 million are dogs and 3.2 are cats. 1.5 million are euthanized every year.
-Gelieve zo kort mogelijk maken/houden
+Shot 5: In the US, almost 7 million pets are sent to shelters every year.  This comes down to 3.3 million dogs and 3.2 million cats. 1.5 million of which have to be euthanized on a yearly basis.
 
-Shot 6: These are good pets that have faced the hardship of abandonment and are currently looking for a loving home where they can simply live a happy life.
+Shot 6: These are good pets that have faced the hardship of abandonment and are currently looking for a loving home where they want nothing more than to live a happy life.
 
-Shot 7: With our interactive experience we’re trying to get these numbers down. Simply enter your Postal code, the type of animal you’re looking for, set the range and press click. 
+Shot 7: Our interactive experience aims to drastically decrease these numbers. Simply select the type of pet you are looking for, Enter your postal code, set the range and press enter. 
 
-Shot 8: See which animals are in your surroundings and interactive with them in our game. 
-Loop even door key features van de game heen, opnieuw niet te lang.
+Shot 8: Quickly find the available shelter pets in your area. Get to know them by interacting in a playful manner. 
 
-Shot X: Slogan Slogan, Petfinder. For more information: https://theshelterpetproject.org/
+Shot X: Petfinder. Do the right thing, consider adoption.  For more information visit: theshelterpetproject.org
