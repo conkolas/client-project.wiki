@@ -1,0 +1,5 @@
+Today we have conducted our first user tests with a basic version of the game. We recorded the testing with the OBS screen recording programme so that we can study the behaviour of the playtesters. So far the game allows the player to enter their postal code, their prefered range and the animal type they would like to search for. Then the game is loaded and the player can walk around the animal pen and select a static pet model by clicking on them. A screen will pop up with basic information about the pet and a picture. 
+
+The first thing that the playtest showed us is that the landing page works smoothly and intuitive, the users had no trouble finding out what was expected from them. I believe this is because the layout is familiar and simple. The order of the requirements seems logical. The landing page also provides feedback when one of the fields  ![](https://gyazo.com/e119c4209808b02e5268cee38384e956)
+
+The second part of the playtest allowed the players to walk around the animal pen and interact with the pets. This
