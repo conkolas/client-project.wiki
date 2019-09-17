@@ -12,7 +12,7 @@ Then I started working on the cat model, this went easier after working on the d
 
 **rigging and animation:**
 
-This was the first time that I worked on rigging and animating a model created in Maya. It is something that I wanted to learn and this project was the perfect occasion for me to pick it up. In order help myself learn about rigging and animating I looked for a tutorial online and consulted various teachers when I ran into problems. correctly rigging and animating proved a bit difficult but in the end I ma
+This was the first time that I worked on rigging and animating a model created in Maya. It is something that I wanted to learn and this project was the perfect occasion for me to pick it up. In order help myself learn about rigging and animating I looked for a tutorial online and consulted various teachers when I ran into problems. correctly rigging and animating proved a bit difficult but in the end, I made it work.
 
 * (Link to rigging and animation tutorial)
 
