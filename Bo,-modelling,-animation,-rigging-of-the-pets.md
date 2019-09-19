@@ -3,14 +3,14 @@
 2 dogs. For our game, we need cat and dog models. I decided to start with making one from scratch for the dogs. Since this is my first time with modelling and animating an animal I decided to look for tutorials online. The tutorial I found was perfect for me since it helped me to learn how to model an animal step by step. The first dog model is the one that we have used in the user tests. Since we have 3 dog sizes: small, medium and large the idea was to first create one model with rigging and animation and scale it to fit the 3 types so that we have at least one working dog mode for each type. Then I started working on a model for smaller dogs as well to add some variation to our game since the more unique our dogs are the easier it will be for the player to relate to them. I created one bigger dog model and one for a smaller dog.  
 
 * https://www.youtube.com/watch?v=Emj5nKTqhAk&t=11s
-![image (2)](https://user-images.githubusercontent.com/54839709/65264810-b76ee000-db0f-11e9-9ae6-2c2d079e4a6f.png)
+![image](https://user-images.githubusercontent.com/54839709/65264813-b8077680-db0f-11e9-961a-26850108ae50.png)
 ![image (1)](https://user-images.githubusercontent.com/54839709/65264812-b76ee000-db0f-11e9-9115-9bba224e20fa.png)
 Then I started working on the cat model, this went easier after working on the dog since I had made some hours with Maya already for this project. I used the same tutorial as before but this time to make a cat model. When the model was done I placed it aside to focus on rigging and animating the dog. 
 
-![image](https://user-images.githubusercontent.com/54839709/65264813-b8077680-db0f-11e9-961a-26850108ae50.png)
+
 ![image (4)](https://user-images.githubusercontent.com/54839709/65264814-b8077680-db0f-11e9-8d39-efd684edde8c.png)
 ![image (3)](https://user-images.githubusercontent.com/54839709/65264815-b8077680-db0f-11e9-9d44-938849b95c7e.png)
-
+![image (2)](https://user-images.githubusercontent.com/54839709/65264810-b76ee000-db0f-11e9-9ae6-2c2d079e4a6f.png)
 
 **rigging and animation:**
 
