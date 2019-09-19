@@ -1,0 +1,5 @@
+Creating a Vector Board
+
+Once the client and my teammates are satisfied with the storyline created in the storyboard i'm starting with the vector boards. During this proces I mainly focus on creating the style and the color scheme of the video. By asking for feedback early on I avoid dissonance between me and the other party. This is usually a time consuming proces, in some cases it even takes longer than animating the video. It all depends on the complexity of the vectors. On this project I knew I was going to make moving characters and that's a proces that takes a lot of consideration. You have to think ahead. You want to minimize the amount of work you have to do during the animation proces so it's very important to make the vectors suitabke for motion graphics. In the end I was very satisfied with the way the vectors turned out. They suit our game and the message of the client nicely. 
+
+Kai
