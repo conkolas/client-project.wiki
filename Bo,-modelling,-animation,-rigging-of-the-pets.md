@@ -22,12 +22,16 @@ Correctly rigging and animating proved a bit difficult but in the end, I managed
 
 My project partner Kaj lend me the Walt Disney book on animation which helped me to get a better grasp on how cats and dogs walk and how their bone structure is built. This book was a great help since it visualised the complete walking cycle. However, creating a good looking walking animation was difficult since I was unable to make them look natural from scratch. This was because of a problem I ran into regarding the IK handles since some of them wouldn’t move the way I intended them to. This is why I consulted Herman on the matter and he taught me about making the IK handles sticky. This sort of sets a bottom or ground layer for the model. this means that when a model is moved down and the paws hit the grid or ground the legs will bend since they detect that a bottom had been hit. This made my life a lot easier and my walking animation a lot smoother and more realistic.  We implemented it into our unity project and after a few Unity adjustments, we now had our dogs actually walking around, in an extremely happy fashion. 
 
-* (movie or pics on the walking animation)
+* ![image](https://user-images.githubusercontent.com/54839709/65264813-b8077680-db0f-11e9-961a-26850108ae50.png)
 
 
 Next up was an idle animation for the dog sitting going from a standing to sitting position. This seemed easy to me after creating the walking animation. However, when I made the dog sit down its knees would bend inwards no matter what I tried. Then Mark told me about a twist option that I had overlooked that easily fixed this problem. 
 
 * (pic of sitting animation)
+
+Then I worked on the jumping animation, I made the dog jumping from the standing position. I had the same problem with the knees, so I changed that.
+
+
 
 Now it was time to work on implementing the rigging and animation that I made into the other models. My idea was to save time by recycling the rigging and animation on smaller models. I tried switching the existing rig to the other models and placing the other models into the existing animation. However, this did not work since when you export an animation the IK handles are worked into it making it impossible to adjust them. 
 
@@ -35,6 +39,6 @@ This brought me back to Mark that suggested that I tried working with pole vecto
 
 At this point in time, there are 3 days left to finish the project and it will simply take me to much time to recycle the existing rigging and animation to the other models I created. This is why I have decided to place my focus on rigging and animating the cat model. Since it is important that we have at least one working cat and dog model which is the base requirement for our game. When I have time left I will try to do the same for the other models. If this is not possible within the scope of the project I still wish to finish working on the other models so that I can add them to my portfolio. 
 
-* (a bit about modeling the cat)
+For the cat model I used a reference picture of a cat skeleton to see where the bending points are, I used the same methods that I used for making the dogs. This went pretty well. Because I couldn't reuse the rig and animations, I rigged the cat all over again and made new animations.
 
 This is the first time that I tried my hand at rigging and animation my own models and I am happy with the results so far even though I have not managed to get as much work done as I hoped.
