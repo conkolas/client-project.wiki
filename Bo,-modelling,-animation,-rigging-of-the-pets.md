@@ -27,11 +27,11 @@ My project partner Kaj lend me the Walt Disney book on animation which helped me
 
 Next up was an idle animation for the dog sitting going from a standing to sitting position. This seemed easy to me after creating the walking animation. However, when I made the dog sit down its knees would bend inwards no matter what I tried. Then Mark told me about a twist option that I had overlooked that easily fixed this problem. 
 
-* (pic of sitting animation)
+![image (5)](https://user-images.githubusercontent.com/54839709/65313567-dbc0d000-db94-11e9-9255-3d9cc41505b7.png)
 
 Then I worked on the jumping animation, I made the dog jumping from the standing position. I had the same problem with the knees, so I changed that.
 
-
+![image (6)](https://user-images.githubusercontent.com/54839709/65313565-dbc0d000-db94-11e9-9d94-dde2717364eb.png)
 
 Now it was time to work on implementing the rigging and animation that I made into the other models. My idea was to save time by recycling the rigging and animation on smaller models. I tried switching the existing rig to the other models and placing the other models into the existing animation. However, this did not work since when you export an animation the IK handles are worked into it making it impossible to adjust them. 
 
